@@ -17,12 +17,7 @@
   <a href="#contributing">Contributing</a>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/React_Native-0.73-blue?style=for-the-badge&logo=react" alt="React Native">
-  <img src="https://img.shields.io/badge/Expo-SDK_50-black?style=for-the-badge&logo=expo" alt="Expo">
-  <img src="https://img.shields.io/badge/TypeScript-5.0-blue?style=for-the-badge&logo=typescript" alt="TypeScript">
-  <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License">
-</p>
+
 
 ---
 
@@ -69,26 +64,3 @@
 
 ---
 
-## 🚀 Installation
-
-### Prerequisites
-
-- Node.js 18+ 
-- npm or yarn
-- Expo CLI
-- iOS Simulator / Android Emulator / Physical Device
-
-### Quick Start
-
-```bash
-# Clone the repository
-git clone https://github.com/yourusername/health-dashboard.git
-
-# Navigate to project directory
-cd health-dashboard
-
-# Install dependencies
-npm install
-
-# Start the development server
-npx expo start
